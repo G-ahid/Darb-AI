@@ -1,5 +1,5 @@
 # DarbAI
-
+thats  bull shit
 An AI chatbot that hotels and riads in Morocco can put on their own website to answer guest questions instantly — check-in times, amenities, directions, local recommendations — without a human answering the same messages all day.
 
 Each hotel gets a chatbot branded as their own, running on a shared backend. Guests get instant answers, hotel staff get their time back.
